@@ -1,0 +1,5 @@
+node_modules
+.next
+.pio
+.playwright-mcp
+.vscode
